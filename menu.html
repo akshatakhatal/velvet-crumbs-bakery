@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu | Velvet Crumb Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="Bakery home">
+          <span class="brand-mark">V</span>
+          <span class="brand-text">Velvet Crumb</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="menu.html" class="active">Menu</a>
+          <a href="about.html">About</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          
+          <a href="account.html" class="icon-button" aria-label="Account">👤</a>
+          <a href="cart.html" class="icon-button" aria-label="Cart">🛒<span class="icon-count" data-cart-count>0</span></a>
+          <button class="icon-button nav-toggle" aria-label="Menu">☰</button>
+        </div>
+      </div>
+      <div class="mobile-drawer">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="backdrop"></div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-inner">
+          <div>
+            <div class="breadcrumbs"><a href="index.html">Home</a> / <span>Menu</span></div>
+            <h1>Find your new favourite</h1>
+            <p class="lead">Handcrafted in small batches, ready to make your day a little sweeter.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filters-bar">
+            <div class="selection-list" data-category-filters></div>
+          </div>
+          <div class="filters-bar">
+            <div class="filter-group">
+              <input id="searchInput" class="input" type="search" placeholder="Search menu..." aria-label="Search products" />
+            </div>
+            <div class="filter-group">
+              <select id="priceFilter" class="select">
+                <option value="">Price</option>
+                <option value="under-300">Under ₹300</option>
+                <option value="300-700">₹300 - ₹700</option>
+                <option value="700-plus">₹700+</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <select id="ratingFilter" class="select">
+                <option value="">Rating</option>
+                <option value="4.5">4.5+</option>
+                <option value="4.7">4.7+</option>
+                <option value="4.9">4.9+</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <select id="typeFilter" class="select">
+                <option value="">Egg / Eggless</option>
+                <option value="Egg">Egg</option>
+                <option value="Eggless">Eggless</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <select id="availabilityFilter" class="select">
+                <option value="">Availability</option>
+                <option value="available">Available</option>
+                <option value="low-stock">Low Stock</option>
+                <option value="out-of-stock">Out of stock</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <select id="sortFilter" class="select">
+                <option value="featured">Featured</option>
+                <option value="newest">Newest</option>
+                <option value="price-low">Price low → high</option>
+                <option value="price-high">Price high → low</option>
+                <option value="rating">Rating</option>
+                <option value="popular">Popular</option>
+              </select>
+            </div>
+          </div>
+          <p class="results-count" id="menuResultsCount" aria-live="polite"></p>
+          <div class="product-grid" id="menuProducts"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="color:white; margin-bottom:1rem;"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></div>
+          <p>Crafted fresh for celebration, gifting and everyday joy.</p>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="login.html">Login</a></li><li><a href="account.html">Account</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li>hello@velvetcrumb.in</li><li>+91 98765 43210</li><li>Bengaluru</li></ul></div>
+      </div>
+      <div class="container footer-bottom"><span>© 2025 Velvet Crumb Bakery</span><span>Freshly baked with love</span></div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+  </body>
+</html>

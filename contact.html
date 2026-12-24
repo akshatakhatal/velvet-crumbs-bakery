@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Velvet Crumb Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar"><a href="index.html" class="brand"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></nav><div class="nav-actions"><a href="account.html" class="icon-button">👤</a><a href="cart.html" class="icon-button">🛒<span class="icon-count" data-cart-count>0</span></a><button class="icon-button nav-toggle">☰</button></div></div>
+      <div class="mobile-drawer"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+      <div class="backdrop"></div>
+    </header>
+    <main>
+      <section class="page-hero"><div class="container page-hero-inner"><div><div class="breadcrumbs"><a href="index.html">Home</a> / <span>Contact</span></div><h1>Let’s talk pastries</h1></div></div></section>
+      <section class="section"><div class="container contact-grid">
+        <div class="card" style="padding:2rem;">
+          <h3>Send a message</h3>
+          <form id="contactForm" class="checkout-form">
+            <div class="form-grid">
+              <div class="form-field"><label for="contactName">Name</label><input id="contactName" class="input" name="name" placeholder="Your name" autocomplete="name" required /></div>
+              <div class="form-field"><label for="contactEmail">Email</label><input id="contactEmail" class="input" name="email" type="email" placeholder="your@email.com" autocomplete="email" required /></div>
+            </div>
+            <div class="form-field"><label for="contactMessage">Message</label><textarea id="contactMessage" class="textarea" name="message" rows="5" placeholder="Tell us about your custom order or enquiry" required></textarea></div>
+            <p class="small text-muted">Your email app will open with your message addressed to our bakery. No message is sent or stored by this demo site.</p>
+            <button class="btn btn-primary" type="submit">Write to the bakery</button>
+          </form>
+        </div>
+        <div class="card" style="padding:2rem;">
+          <h3>Visit or call</h3>
+          <ul class="feature-list">
+            <li data-bakery-address>12 Lavender Lane, Bengaluru</li>
+            <li data-bakery-hours>Mon-Sun: 8:00 AM - 10:00 PM</li>
+            <li><a href="mailto:hello@velvetcrumb.in" data-bakery-email>hello@velvetcrumb.in</a></li>
+            <li><a href="tel:+919876543210" data-bakery-phone>+91 98765 43210</a></li>
+          </ul>
+        </div>
+      </div></section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid"><div><h3 data-bakery-name>Velvet Crumb</h3><p>Premium bakery essentials for celebrations and daily rituals.</p></div><div><h4>Visit</h4><p data-bakery-address>12 Lavender Lane, Bengaluru</p></div><div><h4>Contact</h4><p><span data-bakery-email>hello@velvetcrumb.in</span><br /><span data-bakery-phone>+91 98765 43210</span></p></div></div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

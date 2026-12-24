@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Account | Velvet Crumb Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar"><a href="index.html" class="brand"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></nav><div class="nav-actions"><a href="account.html" class="icon-button">👤</a><a href="cart.html" class="icon-button">🛒<span class="icon-count" data-cart-count>0</span></a><button class="icon-button nav-toggle">☰</button></div></div>
+      <div class="mobile-drawer"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+      <div class="backdrop"></div>
+    </header>
+    <main>
+      <section class="page-hero"><div class="container page-hero-inner"><div><div class="breadcrumbs"><a href="index.html">Home</a> / <span>Account</span></div><h1>My account</h1></div></div></section>
+      <section class="section">
+        <div class="container">
+          <div class="account-welcome"><div><p class="label">Your bakery account</p><h2 id="accountWelcome">A sweeter little corner.</h2></div><a class="btn btn-outline btn-sm" href="my-orders.html">All orders</a></div>
+          <div class="account-stats" id="accountStats"></div>
+          <div class="account-grid">
+            <section class="card account-panel"><h3>Your profile</h3><div id="accountProfile"></div></section>
+            <section class="card account-panel"><div class="row-between"><h3>Recent orders</h3><a href="my-orders.html" class="text-link">View all</a></div><div id="accountOrders"></div></section>
+          </div>
+          <section class="card account-panel account-offers-panel"><div class="row-between"><div><p class="label">A little thank-you</p><h3>Available discounts</h3></div><a href="offers.html" class="text-link">Browse offers</a></div><div id="accountOffers"></div></section>
+          <section class="card account-panel"><h3>Recent activity</h3><div id="accountActivity"></div></section>
+        </div>
+      </section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/account.js"></script>
+  </body>
+</html>

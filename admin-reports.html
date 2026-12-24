@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reports | Velvet Crumb Admin</title>
+    <link rel="stylesheet" href="css/variables.css" /><link rel="stylesheet" href="css/style.css" /><link rel="stylesheet" href="css/components.css" /><link rel="stylesheet" href="css/admin.css" /><link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body class="admin-body">
+    <aside class="admin-sidebar"><div class="brand"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></div><nav class="admin-nav"></nav></aside>
+    <main class="admin-main">
+      <header class="admin-header"><div><p class="label">The numbers behind the bakes</p><h1>Reports</h1></div></header>
+      <section id="reportStats" class="stats-grid"></section>
+      <section class="panel-grid">
+        <article class="card panel"><p class="label">Revenue</p><h2>Paid sales by month</h2><div id="reportRevenueChart"></div></article>
+        <article class="card panel"><p class="label">Operations</p><h2>Orders by status</h2><div id="reportOrderChart"></div></article>
+      </section>
+      <section class="card panel"><p class="label">Customer favourites</p><h2>Bestselling products</h2><div id="reportProducts"></div></section>
+      <p class="text-muted">These reports reflect database orders and are demo accounting data.</p>
+    </main>
+    <script src="js/data.js"></script><script src="js/storage.js"></script><script src="js/api.js"></script><script src="js/utils.js"></script><script src="js/admin-reports.js"></script><script src="js/admin-auth.js"></script>
+  </body>
+</html>

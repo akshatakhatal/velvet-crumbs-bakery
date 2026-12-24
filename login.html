@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Velvet Crumb Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="Velvet Crumb Bakery home">
+          <span class="brand-mark">V</span>
+          <span class="brand-text">Velvet Crumb</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          
+          <a href="account.html" class="icon-button" aria-label="Account">👤</a>
+          <a href="cart.html" class="icon-button" aria-label="Cart">🛒<span class="icon-count" data-cart-count>0</span></a>
+          <button class="icon-button nav-toggle" aria-label="Menu">☰</button>
+        </div>
+      </div>
+      <div class="mobile-drawer">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="backdrop"></div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container auth-shell">
+          <div class="auth-tabs">
+            <button type="button" class="btn auth-tab active" data-auth-toggle="#loginPanel">Login</button>
+            <button type="button" class="btn btn-secondary auth-tab" data-auth-toggle="#registerPanel">Register</button>
+          </div>
+
+          <div id="loginPanel" class="auth-panel active">
+            <form id="loginForm" class="auth-form">
+              <div class="form-field">
+                <label for="loginEmail">Email address</label>
+                <input id="loginEmail" class="input" type="email" name="email" placeholder="name@example.com" required />
+              </div>
+              <div class="form-field">
+                <label for="loginPassword">Password</label>
+                <div class="password-field">
+                  <input id="loginPassword" class="input" type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required />
+                  <button class="password-toggle" type="button" data-password-toggle aria-controls="loginPassword" aria-label="Show password" aria-pressed="false">Show</button>
+                </div>
+              </div>
+              <a class="forgot-password" href="mailto:hello@velvetcrumb.in?subject=Password%20help">Forgot your password?</a>
+              <p class="auth-notice">This preview keeps demo accounts in this browser only. Connect a secure authentication service before accepting real customer accounts.</p>
+              <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+          </div>
+
+          <div id="registerPanel" class="auth-panel">
+            <form id="registerForm" class="auth-form">
+              <div class="form-field">
+                <label for="registerName">Full name</label>
+                <input id="registerName" class="input" type="text" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-field">
+                <label for="registerEmail">Email address</label>
+                <input id="registerEmail" class="input" type="email" name="email" placeholder="name@example.com" required />
+              </div>
+              <div class="form-field">
+                <label for="registerPhone">Phone number</label>
+                <input id="registerPhone" class="input" type="tel" name="phone" placeholder="98765 43210" required />
+              </div>
+              <div class="form-field">
+                <label for="registerPassword">Password</label>
+                <div class="password-field">
+                  <input id="registerPassword" class="input" type="password" name="password" placeholder="Choose a password" autocomplete="new-password" minlength="8" required />
+                  <button class="password-toggle" type="button" data-password-toggle aria-controls="registerPassword" aria-label="Show password" aria-pressed="false">Show</button>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="registerConfirmPassword">Confirm password</label>
+                <div class="password-field">
+                  <input id="registerConfirmPassword" class="input" type="password" name="confirmPassword" placeholder="Re-enter the password" autocomplete="new-password" minlength="8" required />
+                  <button class="password-toggle" type="button" data-password-toggle aria-controls="registerConfirmPassword" aria-label="Show password" aria-pressed="false">Show</button>
+                </div>
+              </div>
+              <p class="auth-notice">Account creation is a local preview only and does not create a secure online account.</p>
+              <button type="submit" class="btn btn-primary">Create account</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

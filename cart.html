@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | Velvet Crumb Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar"><a href="index.html" class="brand"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></nav><div class="nav-actions"><a href="account.html" class="icon-button">👤</a><a href="cart.html" class="icon-button">🛒<span class="icon-count" data-cart-count>0</span></a><button class="icon-button nav-toggle">☰</button></div></div>
+      <div class="mobile-drawer"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+      <div class="backdrop"></div>
+    </header>
+    <main>
+      <section class="page-hero"><div class="container page-hero-inner"><div><div class="breadcrumbs"><a href="index.html">Home</a> / <span>Cart</span></div><h1>Your cart</h1></div></div></section>
+      <section class="section"><div class="container cart-layout"><div id="cartItems"></div><aside class="summary-box" id="cartSummary"></aside></div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div class="footer-col"><div class="brand" style="color:white; margin-bottom:1rem;"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></div><p>Crafted fresh for celebration, gifting and everyday joy.</p></div><div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li></ul></div><div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="login.html">Login</a></li><li><a href="account.html">Account</a></li></ul></div><div class="footer-col"><h4>Contact</h4><ul><li>hello@velvetcrumb.in</li><li>+91 98765 43210</li><li>Bengaluru</li></ul></div></div><div class="container footer-bottom"><span>© 2025 Velvet Crumb Bakery</span><span>Freshly baked with love</span></div></footer>
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>

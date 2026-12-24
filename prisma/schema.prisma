@@ -1,0 +1,187 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String    @id @default(cuid())
+  customerId   String    @unique
+  name         String
+  email        String    @unique
+  phone        String    @default("")
+  passwordHash String
+  role         String    @default("customer")
+  loyaltyPoints Int      @default(0)
+  status       String    @default("active")
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  orders       Order[]
+  sessions     Session[]
+  reviews      Review[]
+}
+
+model Session {
+  id        String   @id
+  userId    String
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Category {
+  id        String    @id
+  name      String    @unique
+  image     String    @default("")
+  enabled   Boolean   @default(true)
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  products  Product[]
+}
+
+model Product {
+  id          String         @id
+  name        String
+  categoryId  String
+  category    Category       @relation(fields: [categoryId], references: [id])
+  description String         @default("")
+  price       Float
+  discount    Float          @default(0)
+  rating      Float          @default(5)
+  reviewCount Int            @default(0)
+  stock       Int            @default(0)
+  availability Boolean       @default(true)
+  featured    Boolean        @default(false)
+  bestSeller  Boolean        @default(false)
+  homeBestseller Boolean     @default(false)
+  ingredients String         @default("[]")
+  allergens   String         @default("[]")
+  sizes       String         @default("[]")
+  type        String         @default("Egg")
+  images      ProductImage[]
+  orderItems  OrderItem[]
+  reviews     Review[]
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+}
+
+model ProductImage {
+  id        String  @id @default(cuid())
+  productId String
+  url       String
+  position  Int     @default(0)
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+}
+
+model Coupon {
+  id          String   @id
+  code        String   @unique
+  type        String
+  value       Float
+  minOrder    Float    @default(0)
+  maxDiscount Float    @default(0)
+  startDate   DateTime
+  expiryDate  DateTime
+  usageLimit  Int      @default(100)
+  usedCount   Int      @default(0)
+  description String   @default("")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  orders      Order[]
+}
+
+model Order {
+  id             String      @id
+  userId         String?
+  customerId     String
+  customerName   String
+  customerEmail  String
+  customerPhone  String
+  subtotal       Float
+  discount       Float       @default(0)
+  tax            Float       @default(0)
+  deliveryFee    Float       @default(0)
+  total          Float
+  couponId       String?
+  couponCode     String      @default("")
+  pickupDate     String
+  pickupTime     String
+  paymentMethod  String      @default("PAY AT COUNTER")
+  paymentStatus  String      @default("UNPAID")
+  orderStatus    String      @default("ORDER PLACED")
+  notes          String      @default("")
+  tracking       String      @default("[]")
+  loyaltyAwarded Int?
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+  user           User?       @relation(fields: [userId], references: [id], onDelete: SetNull)
+  coupon         Coupon?     @relation(fields: [couponId], references: [id])
+  items          OrderItem[]
+}
+
+model OrderItem {
+  id                String  @id @default(cuid())
+  orderId           String
+  productId         String
+  name              String
+  price             Float
+  quantity          Int
+  size              String  @default("")
+  cakeType          String  @default("")
+  customMessage     String  @default("")
+  specialInstructions String @default("")
+  order             Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product           Product @relation(fields: [productId], references: [id])
+}
+
+model Review {
+  id           String   @id
+  productId    String
+  userId       String?
+  customerName String
+  rating       Int
+  title        String   @default("")
+  review       String   @default("")
+  status       String   @default("pending")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  product      Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  user         User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+}
+
+model Setting {
+  id           String @id @default("bakery")
+  bakeryName   String @default("Velvet Crumb Bakery")
+  email        String @default("hello@velvetcrumb.in")
+  phone        String @default("+91 98765 43210")
+  address      String @default("12 Lavender Lane, Bengaluru")
+  openingHours String @default("Mon-Sun: 8:00 AM - 10:00 PM")
+  taxRate      Float  @default(0.05)
+  currency     String @default("INR")
+}
+
+model CustomCakeRequest {
+  id            String   @id
+  customer      String
+  phone         String   @default("")
+  email         String   @default("")
+  cakeType      String
+  flavor        String   @default("")
+  size          String   @default("")
+  theme         String   @default("")
+  message       String   @default("")
+  preferredDate String   @default("")
+  status        String   @default("New")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velvet Crumb Bakery</title>
+    <meta name="description" content="Premium bakery storefront with custom cakes, pastries, breads and artisan desserts." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="Velvet Crumb Bakery home">
+          <span class="brand-mark">V</span>
+          <span class="brand-text">Velvet Crumb</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="menu.html?category=Cakes">Categories</a>
+          <a href="about.html">About</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div class="search-wrap">
+            <input class="input" type="search" data-global-search placeholder="Search sweets..." aria-label="Search products"/>
+            <div class="search-results" data-search-results></div>
+          </div>
+          
+          <a href="account.html" class="icon-button" aria-label="Account">👤</a>
+          <a href="cart.html" class="icon-button" aria-label="Cart">
+            🛒
+            <span class="icon-count" data-cart-count>0</span>
+          </a>
+          <button class="icon-button nav-toggle" aria-label="Menu">☰</button>
+        </div>
+      </div>
+      <div class="mobile-drawer">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="menu.html?category=Cakes">Categories</a>
+        <a href="about.html">About</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+        
+        <a href="account.html">Account</a>
+        <a href="cart.html">Cart</a>
+      </div>
+      <div class="backdrop"></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content fade-in">
+            <p class="eyebrow"><span class="hero-sparkle">✳</span> Your neighbourhood artisan bakery · Kalyan</p>
+            <h1 class="hero-title">A little sweetness, <em>made from scratch.</em></h1>
+            <p class="lead">Slow mornings, beautiful celebrations, and all the buttery little moments in between. Baked fresh in small batches, just for you.</p>
+            <div class="hero-actions">
+              <a href="menu.html" class="btn btn-primary">Find your favourite <span aria-hidden="true">→</span></a>
+              <a href="#custom-cakes" class="btn btn-secondary">Dream up a cake</a>
+            </div>
+            <div class="hero-note"><span class="hero-note-icon" aria-hidden="true">✦</span><span><strong>Good things take butter.</strong><br>Real ingredients, zero shortcuts.</span></div>
+          </div>
+
+          <div class="hero-visual fade-in">
+            <div class="hero-image-wrap">
+              <img data-home-image="hero" src="assets/images/Mirrored Chocolate Cake Celebration.png" alt="A handcrafted celebration cake from Velvet Crumb" />
+              <div class="hero-image-caption"><span class="caption-flourish">✳</span><span>Made for the<br><strong>moments that matter.</strong></span></div>
+            </div>
+            <div class="hero-sticker" aria-label="Baked fresh every day"><span>BAKED</span><strong>with<br>♥</strong><span>LOVE</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bakery-promise" aria-label="Bakery highlights">
+        <div class="container promise-inner">
+          <div><span class="promise-icon" aria-hidden="true">♨</span><span><strong>Out of the oven</strong><small>Fresh bakes, every morning</small></span></div>
+          <span class="promise-divider" aria-hidden="true"></span>
+          <div><span class="promise-icon" aria-hidden="true">✿</span><span><strong>Made by hand</strong><small>Small batches, lots of love</small></span></div>
+          <span class="promise-divider" aria-hidden="true"></span>
+          <div><span class="promise-icon" aria-hidden="true">⌂</span><span><strong>Your local bakery</strong><small>Pickup & delivery in Bengaluru</small></span></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div><p class="label">A little something lovely</p><h2 class="section-title">Straight from our oven</h2><p class="section-subtitle">The bakes our regulars come back for.</p></div>
+            <a href="menu.html" class="text-link">See the whole menu <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="product-grid home-bestseller-grid" data-featured-products></div>
+        </div>
+      </section>
+
+      <section class="section home-category-section">
+        <div class="container">
+          <div class="section-header">
+            <div><p class="label">Take your pick</p><h2 class="section-title">What are you craving?</h2></div>
+          </div>
+          <div class="category-grid" data-home-categories></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container story-layout">
+          <div class="story-image fade-in">
+            <img data-home-image="story" src="https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=1200&q=80" alt="A baker preparing fresh pastries in the bakery kitchen" />
+          </div>
+          <div class="fade-in">
+            <p class="label">Our story</p>
+            <h2 class="section-title">Baked the old-fashioned way, with a modern twist.</h2>
+            <p class="lead">From our tiny neighborhood kitchen to your celebration table, we craft desserts that feel personal, warm, and unforgettable.</p>
+            <p class="text-muted">Every loaf, tart and custom cake is baked with care using real ingredients, balanced flavours and elegant finishing touches.</p>
+            <a href="about.html" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header text-center">
+            <p class="label">Why choose us</p>
+            <h2 class="section-title">The bakery difference</h2>
+          </div>
+          <div class="feature-boxes bakery-feature-grid">
+            <article class="feature-card card fade-in">
+              <div class="feature-icon">🌾</div>
+              <h3>Real, lovely ingredients</h3>
+              <p class="small text-muted">Good butter, real vanilla, seasonal fruit. You can taste the difference.</p>
+            </article>
+            <article class="feature-card card fade-in">
+              <div class="feature-icon">👩‍🍳</div>
+              <h3>Made fresh each morning</h3>
+              <p class="small text-muted">We bake in small batches, so every pastry arrives at its delicious best.</p>
+            </article>
+            <article class="feature-card card fade-in">
+              <div class="feature-icon">🎨</div>
+              <h3>Your idea, our cake</h3>
+              <p class="small text-muted">Tell us the occasion and we'll make a centrepiece that's unmistakably yours.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="label">Best sellers</p>
+            <h2 class="section-title">Loved by dessert lovers</h2>
+          </div>
+          <div class="product-grid" data-best-sellers></div>
+          <template id="homeBestsellerCardTemplate">
+            <article class="product-card fade-in">
+              <div class="product-media">
+                <a data-home-product-details tabindex="-1">
+                  <img data-home-product-image loading="lazy" decoding="async" />
+                </a>
+                <div class="product-badges">
+                  <span class="badge badge-muted" data-home-product-badge></span>
+                </div>
+                <div class="product-actions">
+                  <button class="icon-action quick-view-btn" type="button" data-home-quick-view aria-label="Quick view">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg>
+                  </button>
+                  <button class="icon-action add-cart-btn" type="button" data-home-add-cart aria-label="Add to cart">+</button>
+                </div>
+              </div>
+              <div class="product-content">
+                <div class="product-meta">
+                  <span data-home-product-category></span>
+                  <span class="stock-status" data-home-product-stock></span>
+                </div>
+                <h3 class="product-title"><a data-home-product-details data-home-product-name></a></h3>
+                <p class="product-summary" data-home-product-description></p>
+                <div class="product-rating" data-home-product-rating>
+                  <span aria-hidden="true">★</span>
+                  <span data-home-product-rating-value></span>
+                  <span class="text-muted" data-home-product-review-count></span>
+                </div>
+                <div class="product-pricing">
+                  <span class="price" data-home-product-price></span>
+                  <span class="old-price" data-home-product-old-price hidden></span>
+                </div>
+                <div class="product-footer">
+                  <a class="btn btn-outline btn-sm" data-home-product-details>View details</a>
+                  <button class="btn btn-primary btn-sm add-cart-btn" type="button" data-home-add-cart>Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          </template>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="promo-banner fade-in">
+            <p class="label" style="color: rgba(255,255,255,0.8);">A little thank-you</p>
+            <h2 style="color: white; margin: 0.5rem 0;">Sweeten your next order</h2>
+            <p class="home-offers-intro">Fresh bakery offers, updated as they change.</p>
+            <div class="home-offer-grid" data-home-offers></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="custom-cakes">
+        <div class="container">
+          <div class="section-header">
+            <p class="label">Custom celebration cakes</p>
+            <h2 class="section-title">Have something special in mind?</h2>
+          </div>
+          <div class="two-column-layout" style="display:grid; grid-template-columns:1.2fr .8fr; gap:1.5rem; align-items:start;">
+            <div class="card" style="padding:1.5rem;">
+              <form id="customCakeRequestForm" class="custom-order-form">
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="name">Name</label>
+                    <input id="name" class="input" name="name" type="text" placeholder="Your name" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="phone">Phone</label>
+                    <input id="phone" class="input" name="phone" type="tel" placeholder="+91 98XXXXXX" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="email">Email</label>
+                    <input id="email" class="input" name="email" type="email" placeholder="you@example.com" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="cakeType">Cake type</label>
+                    <select id="cakeType" class="select" name="cakeType">
+                      <option>Birthday</option>
+                      <option>Wedding</option>
+                      <option>Anniversary</option>
+                      <option>Baby shower</option>
+                      <option>Corporate</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="flavor">Flavor</label>
+                    <input id="flavor" class="input" name="flavor" type="text" placeholder="Chocolate, vanilla..." />
+                  </div>
+                  <div class="form-field">
+                    <label for="size">Size</label>
+                    <select id="size" class="select" name="size">
+                      <option>Small</option>
+                      <option>Medium</option>
+                      <option>Large</option>
+                      <option>XL</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="theme">Theme</label>
+                    <input id="theme" class="input" name="theme" type="text" placeholder="Garden, minimal, floral..." />
+                  </div>
+                  <div class="form-field">
+                    <label for="preferredDate">Preferred date</label>
+                    <input id="preferredDate" class="input" name="preferredDate" type="date" />
+                  </div>
+                </div>
+                <div class="form-field" style="margin-top:1rem;">
+                  <label for="message">Message</label>
+                  <textarea id="message" class="textarea" name="message" rows="4" placeholder="Tell us about the idea, message or colors."></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit" style="margin-top:1rem;">Request Custom Cake</button>
+              </form>
+            </div>
+            <div class="card" style="padding:1.5rem;">
+              <h3>Let’s design a cake that feels personal.</h3>
+              <p class="text-muted">Tell us about the occasion and mood, and we’ll create a proposal with timeline and flavor suggestions.</p>
+              <ul class="list-compact">
+                <li>✔ Theme-inspired design</li>
+                <li>✔ Premium flavor curation</li>
+                <li>✔ Delivery scheduling</li>
+                <li>✔ Wedding and celebration support</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="label">Testimonials</p>
+            <h2 class="section-title">Sweet words from our customers</h2>
+          </div>
+          <div class="review-grid" data-home-reviews></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="label">Instagram</p>
+            <h2 class="section-title">Bakes we’re proud to share</h2>
+          </div>
+          <div class="instagram-grid">
+            <img data-home-image="gallery-1" src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=900&q=80" alt="A celebration cake decorated by the bakery" />
+            <img data-home-image="gallery-2" src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=80" alt="Freshly decorated cupcakes" />
+            <img data-home-image="gallery-3" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80" alt="Golden flaky pastries" />
+            <img data-home-image="gallery-4" src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=900&q=80" alt="A creamy bakery cheesecake" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="newsletter-box fade-in">
+            <div class="row-between" style="align-items:center; flex-wrap:wrap;">
+              <div>
+                <p class="label">Join the list</p>
+                <h2 style="margin: 0.5rem 0;">Get fresh bakes and special offers.</h2>
+              </div>
+              <form id="newsletterForm" class="newsletter-form" style="width:min(100%, 460px);">
+                <input class="input" type="email" name="newsletterEmail" placeholder="Your email address" aria-label="Email address" required />
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button class="storefront-customize-trigger" type="button" data-customizer-open aria-controls="storefrontCustomizer" aria-expanded="false">
+      <span aria-hidden="true">✳</span> Make it yours
+    </button>
+    <div class="customizer-backdrop" data-customizer-close></div>
+    <aside class="storefront-customizer" id="storefrontCustomizer" role="dialog" aria-modal="true" aria-labelledby="customizerTitle" aria-hidden="true">
+      <div class="customizer-header">
+        <div><p class="label">Your little corner</p><h2 id="customizerTitle">Make it yours</h2></div>
+        <button class="customizer-close" type="button" data-customizer-close aria-label="Close customizer">×</button>
+      </div>
+      <p class="customizer-intro">Add your own bakery photos and choose the feel of your storefront. Your changes are saved in this browser.</p>
+      <label class="customizer-field" for="homeLayout">Page layout
+        <select class="select" id="homeLayout">
+          <option value="editorial">Editorial · roomy & elegant</option>
+          <option value="cozy">Cozy · warm & compact</option>
+          <option value="gallery">Gallery · image-forward</option>
+        </select>
+      </label>
+      <label class="customizer-field" for="homeAccent">Accent colour
+        <span class="customizer-color-row"><input id="homeAccent" type="color" value="#8b4a3a"><span>Personalise buttons and details</span></span>
+      </label>
+      <div class="customizer-uploads">
+        <p class="customizer-group-title">Your photos</p>
+        <label class="upload-field">Hero / signature bake<input type="file" accept="image/*" data-image-upload="hero"><span>Choose an image…</span></label>
+        <label class="upload-field">Bakery story<input type="file" accept="image/*" data-image-upload="story"><span>Choose an image…</span></label>
+        <label class="upload-field">Gallery photo 1<input type="file" accept="image/*" data-image-upload="gallery-1"><span>Choose an image…</span></label>
+        <label class="upload-field">Gallery photo 2<input type="file" accept="image/*" data-image-upload="gallery-2"><span>Choose an image…</span></label>
+        <label class="upload-field">Gallery photo 3<input type="file" accept="image/*" data-image-upload="gallery-3"><span>Choose an image…</span></label>
+        <label class="upload-field">Gallery photo 4<input type="file" accept="image/*" data-image-upload="gallery-4"><span>Choose an image…</span></label>
+      </div>
+      <div class="customizer-actions">
+        <button class="btn btn-secondary" type="button" data-customizer-reset>Reset appearance</button>
+        <span class="customizer-saved" data-customizer-status aria-live="polite">Changes save automatically</span>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="color: white; margin-bottom: 1rem;">
+            <span class="brand-mark">V</span>
+            <span class="brand-text">Velvet Crumb</span>
+          </div>
+          <p>Crafting bakery experiences for gifting, celebration and everyday treats.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="account.html">Account</a></li>
+            <li><a href="account.html#accountOrders">Orders</a></li>
+            <li></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li data-bakery-email>hello@velvetcrumb.in</li>
+            <li data-bakery-phone>+91 98765 43210</li>
+            <li data-bakery-address>12 Lavender Lane, Bengaluru</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Opening hours</h4>
+          <ul>
+            <li data-bakery-hours>Mon - Sun: 8:00 AM - 10:00 PM</li>
+            <li>Express delivery: 12 PM - 9 PM</li>
+            <li>Instagram / Facebook / Pinterest</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2025 Velvet Crumb Bakery</span>
+        <span>Crafted with sweetness</span>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

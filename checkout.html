@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | Velvet Crumb Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar"><a href="index.html" class="brand"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></nav><div class="nav-actions"><a href="account.html" class="icon-button">👤</a><a href="cart.html" class="icon-button">🛒<span class="icon-count" data-cart-count>0</span></a><button class="icon-button nav-toggle">☰</button></div></div>
+      <div class="mobile-drawer"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+      <div class="backdrop"></div>
+    </header>
+    <main>
+      <section class="page-hero"><div class="container page-hero-inner"><div><div class="breadcrumbs"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / <span>Checkout</span></div><h1>Checkout</h1></div></div></section>
+      <section class="section"><div class="container checkout-grid"><div class="card" style="padding:1.5rem;"><form id="checkoutForm" class="checkout-form">
+        <h3>Customer details</h3>
+        <div class="form-grid"><div class="form-field"><label for="checkoutName">Name</label><input id="checkoutName" class="input" name="name" autocomplete="name" required /></div><div class="form-field"><label for="checkoutEmail">Email</label><input id="checkoutEmail" class="input" name="email" type="email" autocomplete="email" required /></div><div class="form-field"><label for="checkoutPhone">Phone</label><input id="checkoutPhone" class="input" name="phone" type="tel" autocomplete="tel" required /></div></div>
+        <h3>Pickup details</h3>
+        <div class="checkout-note" data-pickup-location-note>Choose a collection time between 8:00 AM and 10:00 PM. We’ll have your order packed and ready at our bakery.</div>
+        <div class="form-grid"><div class="form-field"><label for="pickupDate">Pickup date</label><input id="pickupDate" class="input" type="date" name="pickupDate" required /></div><div class="form-field"><label for="pickupTime">Pickup time</label><input id="pickupTime" class="input" type="time" name="pickupTime" min="08:00" max="22:00" required /></div></div>
+        <div class="form-field"><label for="checkoutInstructions">Special instructions</label><textarea id="checkoutInstructions" class="textarea" name="instructions" rows="3"></textarea></div>
+        <h3>Payment</h3>
+        <div class="selection-list">
+          <label class="chip active"><input type="radio" name="paymentMethod" value="PAY AT COUNTER" checked /> Pay at counter</label>
+        </div>
+        <p class="checkout-note">Your order will be saved securely. No payment is collected; please pay at the bakery counter.</p>
+        <div class="form-field"><label for="couponInput">Coupon code</label><div class="coupon-entry"><input class="input" id="couponInput" name="couponCode" placeholder="WELCOME10" /><button type="button" id="applyCouponBtn" class="btn btn-secondary">Apply</button></div><p class="coupon-feedback" id="checkoutCouponFeedback" aria-live="polite"></p></div>
+        <button type="submit" class="btn btn-primary">Save demo order</button>
+      </form></div><aside class="summary-box" id="checkoutSummary"></aside></div></section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>

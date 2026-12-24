@@ -1,0 +1,42 @@
+.section-surface { background: rgba(255,255,255,0.5); border-radius: 24px; border: 1px solid rgba(126,88,76,0.06); padding: 1.35rem; }
+.muted-pill { padding: 0.5rem 0.8rem; border-radius: var(--radius-pill); background: rgba(139,74,58,0.08); color: var(--primary); font-weight: 700; }
+.row-between { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; }
+.stack { display: grid; gap: 1rem; }
+.mini-stat { padding: 1rem; background: rgba(255,255,255,0.82); border: 1px solid rgba(94,70,59,0.07); border-radius: 18px; }
+
+.selection-list { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+.selection-list .chip { margin: 0; }
+
+.button-row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.list-compact { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.icon-inline { display: inline-flex; align-items: center; gap: 0.35rem; }
+
+.shadow-soft { box-shadow: var(--shadow-soft); }
+.image-frame { border-radius: 22px; overflow: hidden; }
+
+.audit-row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid rgba(94,70,59,0.07); }
+
+.order-card { background: rgba(255,255,255,0.7); border: 1px solid rgba(94,70,59,0.07); border-radius: 20px; padding: 1rem; }
+.order-card .head { display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+
+.account-nav { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem; }
+.account-nav a { border-radius: 999px; padding: 0.65rem 1rem; background: rgba(255,255,255,0.7); border: 1px solid rgba(94,70,59,0.07); }
+.account-nav a.active { background: var(--primary); color: var(--white); }
+
+.status-badge { border-radius: 999px; display: inline-flex; align-items: center; padding: 0.35rem 0.7rem; font-size: 0.73rem; font-weight: 700; }
+.status-badge.pending { background: rgba(217,119,6,0.12); color: var(--warning); }
+.status-badge.confirmed { background: rgba(37,99,235,0.12); color: var(--info); }
+.status-badge.preparing { background: rgba(201,121,82,0.15); color: var(--primary); }
+.status-badge.ready { background: rgba(46,125,50,0.12); color: var(--success); }
+.status-badge.out { background: rgba(139,74,58,0.14); color: var(--primary); }
+.status-badge.delivered { background: rgba(46,125,50,0.12); color: var(--success); }
+.status-badge.cancelled { background: rgba(180,35,24,0.12); color: var(--danger); }
+
+.tag-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tag { background: rgba(139,74,58,0.08); border-radius: 999px; padding: 0.4rem 0.7rem; color: var(--primary); font-size: 0.72rem; font-weight: 600; }
+
+.text-center { text-align: center; }
+
+@media (max-width: 767px) {
+  .button-row { flex-direction: column; }
+}

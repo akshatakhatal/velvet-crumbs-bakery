@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Orders | Velvet Crumb</title>
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="index.html" class="brand"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></a>
+        <nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="menu.html">Shop</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></nav>
+        <div class="nav-actions"><a href="account.html" class="icon-button" aria-label="Account">👤</a><a href="cart.html" class="icon-button" aria-label="Cart">🛒<span class="icon-count" data-cart-count>0</span></a><button class="icon-button nav-toggle" type="button" aria-label="Open menu">☰</button></div>
+      </div>
+      <div class="mobile-drawer"><a href="index.html">Home</a><a href="menu.html">Shop</a><a href="account.html">Account</a></div>
+      <div class="backdrop"></div>
+    </header>
+    <main>
+      <section class="page-hero"><div class="container page-hero-inner"><div><div class="breadcrumbs"><a href="index.html">Home</a> / <a href="account.html">Account</a> / <span>Orders</span></div><h1>Your orders</h1><p class="lead">A little history of all your bakery favourites.</p></div></div></section>
+      <section class="section"><div class="container"><div class="orders-list" id="customerOrders"></div></div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-bottom"><span>© 2026 Velvet Crumb Bakery</span><a href="menu.html">Shop the menu</a></div></footer>
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script><script src="js/storage.js"></script><script src="js/utils.js"></script><script src="js/main.js"></script><script src="js/my-orders.js"></script>
+  </body>
+</html>

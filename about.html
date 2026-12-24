@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Velvet Crumb Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar"><a href="index.html" class="brand"><span class="brand-mark">V</span><span class="brand-text">Velvet Crumb</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></nav><div class="nav-actions"><a href="account.html" class="icon-button">👤</a><a href="cart.html" class="icon-button">🛒<span class="icon-count" data-cart-count>0</span></a><button class="icon-button nav-toggle">☰</button></div></div>
+      <div class="mobile-drawer"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+      <div class="backdrop"></div>
+    </header>
+    <main>
+      <section class="page-hero"><div class="container page-hero-inner"><div><div class="breadcrumbs"><a href="index.html">Home</a> / <span>About</span></div><h1>Our Story</h1></div></div></section>
+      <section class="section">
+        <div class="container story-grid">
+          <div class="card" style="padding:2rem;">
+            <h2>Crafted with intention</h2>
+            <p>Velvet Crumb began with one simple idea: exceptional pastries and celebration cakes should be joyful, honest, and deeply personal. We blend slow fermentation, premium ingredients, and artisanal techniques to create desserts that feel special every day.</p>
+            <p>From our signature sourdough loaves to custom celebration cakes, every item is made to make moments sweeter. The bakery is built around hospitality, care, and consistent detail.</p>
+            <div class="stats-row">
+              <div class="stat-box"><strong>Small batches</strong><span>Made fresh with care</span></div>
+              <div class="stat-box"><strong>Real ingredients</strong><span>Chosen for flavour</span></div>
+              <div class="stat-box"><strong>Kalyan</strong><span>Our home bakery</span></div>
+            </div>
+          </div>
+          <div class="image-panel image-frame"><img src="assets\images\about.png" alt="A handcrafted celebration cake finished by the Velvet Crumb team" loading="lazy" /></div>
+        </div>
+      </section>
+      <section class="section soft-bg">
+        <div class="container">
+          <h2 class="section-title">What sets us apart</h2>
+          <div class="feature-grid">
+            <article class="card feature-card"><span class="feature-icon">🌾</span><h3>Slow Crafted</h3><p>Our breads and pastries are made with patient fermentation and carefully sourced ingredients.</p></article>
+            <article class="card feature-card"><span class="feature-icon">🎂</span><h3>Custom Celebrations</h3><p>From birthdays to weddings, we design cakes that tell your story.</p></article>
+            <article class="card feature-card"><span class="feature-icon">🚚</span><h3>Fresh Delivery</h3><p>Freshly baked, carefully packed, and delivered to your door with same-day care.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div><h3 data-bakery-name>Velvet Crumb</h3><p>Premium bakery essentials for celebrations and daily rituals.</p></div>
+        <div><h4>Visit</h4><p data-bakery-address>12 Lavender Lane, Bengaluru</p></div>
+        <div><h4>Contact</h4><p><span data-bakery-email>hello@velvetcrumb.in</span><br /><span data-bakery-phone>+91 98765 43210</span></p></div>
+      </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
